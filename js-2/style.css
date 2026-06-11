@@ -1,0 +1,24 @@
+#subresult{
+    font-size: 40px;
+    color: red;
+   cursor: pointer;
+   
+ 
+}
+#paymentresult{
+ font-size: 40px;
+    color: rgb(55, 0, 255);
+   cursor: pointer;
+}
+.box{
+   text-align: center;
+}
+
+.hi{
+    text-align: center;
+}
+#mysubmit{
+    font-size: larger;
+    border-radius: 5px;
+    border: 2px solid rgb(205, 196, 196);
+}
